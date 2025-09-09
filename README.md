@@ -1,24 +1,47 @@
-# README
+# Avenue Code
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Overview
 
-Things you may want to cover:
+### TBD
 
-* Ruby version
+Take home Assessment 
 
-* System dependencies
+## Technologies
 
-* Configuration
+### Backend
 
-* Database creation
+- **Language**: Ruby
+- **Framework**: Ruby on Rails
 
-* Database initialization
+### API
 
-* How to run the test suite
+For this project, the OpenWeather Ruby Client API (https://github.com/dblock/open-weather-ruby-client) was used to access 
+weather data through the zip_code.
 
-* Services (job queues, cache servers, search engines, etc.)
+With it, various information is returned such as temperature, maximum temperature of the day, 
+minimum temperature of the day, pressure and other information.
 
-* Deployment instructions
+### Getting Started
 
-* ...
+## **Local dependencies**
+
+- Ruby (version 3.1.2)
+- Rails (version 7.0.8)
+
+### Locally
+
+1. **Clone the Repository**
+
+  ```
+  git clone https://github.com/yourusername/avenue.git
+  ```
+
+2. **Install Dependencies**
+
+Open the terminal and go to the project's home folder and run `bundle install`
+
+3. **Run the application**
+
+Run in terminal the command `rails s` and access the page `http://127.0.0.1:3000`
+
+
