@@ -44,4 +44,8 @@ Open the terminal and go to the project's home folder and run `bundle install`
 
 Run in terminal the command `rails s` and access the page `http://127.0.0.1:3000`
 
+### List of requested forecasts
+
+<img width="214" height="432" alt="Screenshot 2025-09-09 at 14 27 57" src="https://github.com/user-attachments/assets/55a7db01-f0a6-46e2-af09-e2af47931577" />
+
 
