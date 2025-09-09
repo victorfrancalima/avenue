@@ -1,0 +1,21 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Climates</h1>
+
+<div id="climates">
+  <% @climates.each do |climate| %>
+    <p><%= climate.city %>, <%= climate.country %></p>
+    <p>Temperature <%= climate.temp %></p>
+    <p>Min <%= climate.temp_min %> / Max <%= climate.temp_max %></p>
+    <p>Humidity <%= climate.humidity %> / Pressure <%= climate.pressure %></p>
+    
+    <%= cached_object = Rails.cache.read("climate_#{climate.id}") %>
+    <p>Object is <%= "#{ cached_object.present? ? "in cache" : "NOT in cache" }"%></p>
+    
+    <p>
+      <%= link_to "Show this climate", climate %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New climate", new_climate_path %>

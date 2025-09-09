@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @climate %>
+
+<div>
+  <%= link_to "Edit this climate", edit_climate_path(@climate) %> |
+  <%= link_to "Back to climates", climates_path %>
+
+  <%= button_to "Destroy this climate", @climate, method: :delete %>
+</div>

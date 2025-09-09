@@ -1,0 +1,9 @@
+Rails.application.routes.draw do
+  resources :climates
+  # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
+
+  root to: 'climates#index'
+
+  # Defines the root path route ("/")
+  # root "articles#index"
+end
